@@ -14,4 +14,4 @@ Mostly mess around with code, reverse engineer things and figure out how stuff w
 #### Selected work
 
 - **[TenetOne](https://github.com/clarkshusband/TenetOne)** — A Minecraft Java 1.8.9 PvP agent trained from randomly initialised weights  
-  <sub>Python</sub>
+  <sub>>_<</sub>
