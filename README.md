@@ -5,11 +5,11 @@
   </picture>
 </p>
 
-**Snowhite** — Connecting semicolons until something compiles
+**Snowhite** — yelling at my ai agent turns me on
 
-Mostly mess around with code, reverse engineer things and figure out how stuff works. I tend to get curious about something and spend far too long looking into it
+i like video games so i reverse engineer them to see people behind walls
 
-**Now** — Currently exploring reverse engineering, game security and building small tools. Also working on a few AI experiments and a Minecraft PvP bot that I'm probably spending too much time on
+**Now** — game security and building small tools. also working on a few side projects and a mc neural network that im probably spending too much time on
 
 #### Selected work
 
