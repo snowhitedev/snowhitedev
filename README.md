@@ -9,7 +9,7 @@
 
 i like video games so i reverse engineer them to see people behind walls
 
-**Now** — game security and building small tools. also working on a few side projects and a mc neural network that im probably spending too much time on
+**Now** — game security and building tools. also working on a few side projects and a mc neural network that im probably spending too much time on
 
 #### Selected work
 
