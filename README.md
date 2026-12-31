@@ -5,11 +5,11 @@
   </picture>
 </p>
 
-**Snowhite** — Connecting semicolons until something compiles.
+**Snowhite** — Connecting semicolons until something compiles
 
-Mostly mess around with code, reverse engineer things and figure out how stuff works. I tend to get curious about something and spend far too long looking into it.
+Mostly mess around with code, reverse engineer things and figure out how stuff works. I tend to get curious about something and spend far too long looking into it
 
-**Now** — Currently exploring reverse engineering, game security and building small tools. Also working on a few AI experiments and a Minecraft PvP bot that I'm probably spending too much time on.
+**Now** — Currently exploring reverse engineering, game security and building small tools. Also working on a few AI experiments and a Minecraft PvP bot that I'm probably spending too much time on
 
 #### Selected work
 
